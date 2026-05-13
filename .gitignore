@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/raw/
+models/*.pkl
+.envvenv/
+stitch/
+project_review.md
+specification.txt
