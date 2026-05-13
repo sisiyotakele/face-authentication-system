@@ -81,7 +81,7 @@ face-authentication-system/
 
 1. **Clone the repo:**
    ```bash
-   git clone https://github.com/y0hannes/face-authentication-system.git
+   git clone https://github.com/sisiyotakele/face-authentication-system.git
    cd face-authentication-system
    ```
 
